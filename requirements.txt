@@ -1,0 +1,26 @@
+# LangChain & LangGraph
+langchain==0.3.14
+langchain-openai==0.2.14
+langchain-community==0.3.14
+langchain-text-splitters==0.3.4
+langgraph==0.2.60
+
+# Vector Store
+chromadb==0.5.23
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# Frontend
+streamlit==1.41.1
+
+# Environment
+python-dotenv==1.0.1
+
+# Database
+sqlalchemy==2.0.36
+
+# Utilities
+pydantic==2.10.4
+tiktoken==0.8.0
+
